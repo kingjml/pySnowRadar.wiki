@@ -13,7 +13,7 @@ To add a new picker for a new group, here are some steps to follow:
 ```
 mygroup.py
 ```
-### 2. Add your picker code as a function, for example:
+### 2. Add your picker code to this `.py` file as a function, for example:
 ```
 def my_picker(trace, arg1, arg2, ... argN, kwarg1, kwarg2, ... kwargN):
     ...code...
